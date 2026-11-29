@@ -9,5 +9,4 @@
     "POSTS_ENABLED": "false",
     "POST_DELAY_HOURS": "24"
   },
-  "triggers": { "crons": ["0 8 * * 0,2,4"] }
-}
+{"triggers": { "crons": ["0 8 * * SUN,TUE,THU"] }
