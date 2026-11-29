@@ -2,23 +2,12 @@
   "name": "nasqly-bot",
   "main": "worker.js",
   "compatibility_date": "2026-11-01",
-
   "vars": {
-    // your GitHub Pages address, no trailing slash
-    "SITE_URL": "https://YOURNAME.github.io/YOUR-REPO",
-    // only the domain (no path): the site allowed to use the chat widget
-    "ALLOWED_ORIGIN": "https://YOURNAME.github.io",
-    // your Facebook Page ID (Page > About > Page transparency, or Meta Business Suite settings)
+    "SITE_URL": "https://nasqly-ui.github.io/nasqly-ui",
+    "ALLOWED_ORIGIN": "https://nasqly-ui.github.io",
     "FB_PAGE_ID": "PUT_PAGE_ID_HERE",
-    // keep "false" while testing; the cron only writes text and logs it
     "POSTS_ENABLED": "false",
-    // posts are scheduled this many hours ahead, so you can review them in Meta Business Suite
     "POST_DELAY_HOURS": "24"
   },
-
-  // Sun, Tue, Thu at 08:00 UTC (10:00 or 11:00 in Egypt depending on daylight saving)
   "triggers": { "crons": ["0 8 * * 0,2,4"] }
-
-  // Optional memory + rate limit: create a KV namespace in Cloudflare, then remove the // and paste its id
-  // , "kv_namespaces": [{ "binding": "CHAT_KV", "id": "PUT_KV_ID_HERE" }]
 }
